@@ -1,0 +1,1 @@
+[![branayoga-schema.png](https://i.postimg.cc/zfvNdTVr/branayoga-schema.png)](https://postimg.cc/mPvKkzYX)
